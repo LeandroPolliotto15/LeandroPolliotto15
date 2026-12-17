@@ -21,5 +21,5 @@ Actualmente estoy construyendo mi portfolio en **Análisis de Datos y Business I
 
 ### 📫 Contacto
 - **LinkedIn:** [Leandro Polliotto](https://www.linkedin.com/in/leandro-polliotto)
-- **Portfolio:** [Leandro](https://shore-naranja-bd4.notion.site/An-lisis-de-Rentabilidad-y-Ventas-Retail-4398ebeb00328064991ffc42dd0e05ac?source=copy_link)
+- **Portfolio:** [Notion Portfolio](https://shore-naranja-bd4.notion.site/Leandro-Polliotto-Data-Analytics-Portfolio-4398ebeb0032807dbd52c1a85720120c?source=copy_link)
 - **Email:** leanpoli15@gmail.com
